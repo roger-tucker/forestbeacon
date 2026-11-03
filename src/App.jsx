@@ -1,7 +1,7 @@
 import './App.css'
 import forestWalk from './assets/images/forest walk 80.JPG'
 import forestChurchBeacon from './assets/images/Forest-church-beacon.jpg'
-import comingUp from './assets/images/wit-helen.jpg'
+import comingUp from './assets/images/praise-prayer.jpeg'
 import toddlerGroup from './assets/images/toddlers1c.jpeg'
 import growingTogether from './assets/images/sundayz 80.JPG'
 import fireValue from './assets/images/fire.jpg'
@@ -47,7 +47,7 @@ function App() {
           <img
             className="coming-up__image"
             src={comingUp}
-            alt="Praise & Prayer 7.30pm 16th Oct"
+            alt="Praise & Prayer 7.30pm 20th Nov"
           />
         </div>
       </section>
@@ -118,7 +118,7 @@ function App() {
           4pm services this autumn: 20th Sept, 18th Oct, 15th Nov.
         </p>
         <p className="home-content__text">
-          On 16th October we meet at 7.30pm for Worship and will then take our 8-9pm slot in the 24 hour Pray for the Forest.
+          On 20th November we meet at 7.30pm for Worship and will then take our 8-9pm slot in the 24 hour Pray for the Forest.
         </p>
       </section>
 
