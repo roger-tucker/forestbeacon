@@ -112,13 +112,15 @@ function App() {
         <section id="news" className="panel">
         <h2 className="section-heading">News</h2>
         <p className="home-content__text">
-          10:30am services this autumn: 4th Oct, 1st Nov, 6th Dec.
+          Christmas Services: 3pm 20th Dec, 3pm 24th Dec
         </p>
         <p className="home-content__text">
-          4pm services this autumn: 20th Sept, 18th Oct, 15th Nov.
+          Next 10:30am service: 6th Dec.
+        </p><p className="home-content__text">
+          Note there is no 4pm service on 20th Dec as we are having a 3pm Carol Service instead.
         </p>
         <p className="home-content__text">
-          On 20th November we meet at 7.30pm for Worship and will then take our 8-9pm slot in the 24 hour Pray for the Forest.
+          On 15th January we meet at 7.30pm for Worship and will then take our 8-9pm slot in the 24 hour Pray for the Forest.
         </p>
       </section>
 
