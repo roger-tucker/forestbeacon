@@ -1,7 +1,7 @@
 import './App.css'
 import forestWalk from './assets/images/forest walk 80.JPG'
 import forestChurchBeacon from './assets/images/Forest-church-beacon.jpg'
-import comingUp from './assets/images/praise-prayer.jpeg'
+import comingUp from './assets/images/advent-journey.jpeg'
 import toddlerGroup from './assets/images/toddlers1c.jpeg'
 import growingTogether from './assets/images/sundayz 80.JPG'
 import fireValue from './assets/images/fire.jpg'
@@ -47,7 +47,7 @@ function App() {
           <img
             className="coming-up__image"
             src={comingUp}
-            alt="Praise & Prayer 7.30pm 20th Nov"
+            alt="Advent Journey 10.30am 6th Dec"
           />
         </div>
       </section>
